@@ -1,0 +1,38 @@
+/* Reset do CSS */
+*{
+    padding: 0;
+    box-sizing: 0;
+    border: 0;
+    margin: 0;
+}
+
+:root{
+    /* Colors */
+    --color-white: #FFFFFF;
+    --color-main-blue: #142A9B;
+    --color-light-blue: #5266C7;
+    --color-soft-blue: #A9B4E8;
+    --color-gold: #D9A441;
+    --color-background: #000328;
+    --color-surface: #091970;
+    /* Sizes */
+    --font-size-h1: 88px;
+    --font-size-h2: 48px;
+    --font-size-h3: 24px;
+    --font-size-h4: 20px;
+    --font-size-body: 16px;
+    --font-size-nav: 15px;
+    --font-size-button: 14px;
+    --font-size-caption: 12px;
+    --font-size-small: 10px;
+    
+    /* Weights */
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+
+    /* Font-family */
+    --font-family-primary: "Bodoni Moda", serif;
+    --font-family-secondary: "Inter", sans-serif;
+}
