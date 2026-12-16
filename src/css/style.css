@@ -1,0 +1,70 @@
+@import url(./global.css);
+
+/* Header */
+header{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 200px;
+    padding: 20px;
+    background-color: var(--color-background);
+}
+
+header > p{
+    font-family: var( --font-family-primary);
+    font-size: var( --font-size-h3);
+    color: var(--color-white);
+}
+
+/* Nav Menu */
+.nav-menu-container > nav > ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-menu-container > nav > ul > li{
+    list-style: none;
+}
+
+.nav-menu-container > nav > ul > li > a{
+    font-family: var(--font-family-secondary);
+    font-size: var(--font-size-nav);
+    font-weight: var( --font-weight-medium);
+    color: var(--color-white);
+    text-decoration: none;
+}
+
+.nav-menu-container > nav > ul > li > a:hover{
+    transition: 0.3s;
+    color: var(--color-main-blue);
+}
+
+/* Theme button */
+
+.theme-btn {
+    padding: 10px 10px;
+    background: linear-gradient(
+        to right,
+        var(--color-white) 50%,
+        transparent 50%
+    );
+    background-size: 200% 100%;
+    background-position: right;
+    color: var(--color-white);
+    font-family: var(--font-family-secondary);
+    font-size: var(--font-size-nav);
+    font-weight: var(--font-weight-medium);
+    border: 1.5px solid var(--color-white);
+    transition:
+        background-position 0.4s ease,
+        color 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+.theme-btn:hover {
+    cursor: pointer;
+    background-position: left;
+    color: var(--color-black);
+}
